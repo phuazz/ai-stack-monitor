@@ -3,8 +3,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # Singapore is UTC+8. Check at 09:00, then hourly through 15:00 for delayed data.
-    - cron: '0 1-7 * * 2-6'
+    # Singapore is UTC+8. The 08:17 and 09:17 checks precede the Saturday 10:00 email.
+    - cron: '17 0-7 * * 2-6'
   workflow_dispatch:
     inputs:
       verify_provider:
